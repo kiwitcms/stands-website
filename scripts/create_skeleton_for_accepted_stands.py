@@ -80,7 +80,7 @@ def main():
             print('\t\t {0}'.format(e))
         else:
             print('[OK]')
-    
+
     with open('../.gitmodules', 'w') as configfile:
         submodule_config.write(configfile)
     return 0
@@ -89,4 +89,3 @@ def main():
 
 if __name__ == '__main__':
     exit(main())
-
