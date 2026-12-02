@@ -96,10 +96,6 @@ showcase: |
         </li>
 
         <li>
-            <a href="https://opencollective.com/kiwitcms/donate">Donate via Open Collective</a> as low as 1 EUR
-        </li>
-
-        <li>
             <a href="https://kiwitcms.us17.list-manage.com/subscribe/post?u=9b57a21155a3b7c655ae8f922&id=c970a37581">
             Join our newsletter
             </a>
