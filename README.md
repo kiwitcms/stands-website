@@ -21,7 +21,7 @@ and we will set it up.
 We automatically generate a link to your video repository and the chatroom.
 
 Your stand will live under _stands.fosdem.org/stands/<your project>_.
- 
+
 ## Workflow
 
 We need two repositories from you, one containing your content (pages) and one containing your static files. All files should go directly in the root of that repository (you should not create a hugo site, it is not necessary).
